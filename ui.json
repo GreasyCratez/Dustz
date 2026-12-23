@@ -1,0 +1,9 @@
+{
+  "kit": "mpc-red",
+  "pages": [
+    { "name": "VINYL", "controls": [
+      { "param": "303 Comp", "widget": "knob" }, { "param": "303 Noise", "widget": "knob" },
+      { "param": "303 Wow Flut", "widget": "knob" }, { "param": "303 Level", "widget": "knob" } ] }
+  ],
+  "style": { "background": "ff1c1c1e", "accent": "ffbfe0ee", "text": "ffffffff", "muted": "ff8a8680" }
+}

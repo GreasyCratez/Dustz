@@ -1,0 +1,29 @@
+{
+  "name": "Dustz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Dstz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "DUSTZ",
+  "knobs": [
+    { "parameter": 21, "label": "Comp" },
+    { "parameter": 22, "label": "Noise" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 23, "label": "WowFlut" },
+    { "parameter": 34, "label": "WarmDrv" },
+    { "parameter": 53, "label": "Cutoff" }
+  ],
+  "file32": "VST/dustz-arm32.so",
+  "file64": "VST/dustz-arm64.so",
+  "description": "The effects section of a classic phrase sampler: two vinyl simulators, a cassette, a warm saturator, lo-fi, compressor, tape echo, reverb, filter + drive, isolator, chorus, phaser, slicer, a slowing platter, a HOLD looper and a two-voice pitch shifter. Sixteen effects, all of them at once if you like, dirt before or after the echo and reverb. 36 programs and a BENT page of circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

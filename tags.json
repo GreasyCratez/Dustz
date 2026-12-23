@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "dustz",
+  "kind": "effect",
+  "style": "multi-fx",
+  "family": "Lo-fi",
+  "tags": ["lo-fi", "vinyl", "tape", "saturation", "compressor", "filter", "circuit-bent"],
+  "clap": ["audio-effect", "multi-effects", "distortion", "compressor", "stereo"],
+  "vst3": "Fx|Distortion|Modulation"
+}
